@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Fairshare</title>
+  <meta name="description" content="Fairshare's privacy policy: what we collect, why, and how to delete it." />
+  <meta property="og:title" content="Privacy Policy — Fairshare" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://fairshare.ink/privacy/" />
+  <link rel="icon" href="/icon.png" />
+  <link rel="apple-touch-icon" href="/icon.png" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="site">
+    <a class="brand" href="/">
+      <img src="/icon.png" alt="" />
+      <span>Fairshare</span>
+    </a>
+    <nav>
+      <a href="/support/">Support</a>
+      <a href="/privacy/">Privacy</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Privacy Policy</h1>
+    <p style="color: var(--text-subtle); font-size: 14px; margin-bottom: 32px;">
+      Last updated: April 28, 2026
+    </p>
+
+    <p class="lead">
+      Fairshare is built around a simple idea: most of the work of running a
+      home is invisible, and visibility helps people share it more fairly.
+      That principle extends to how we handle your data — we collect as little
+      as possible, we tell you exactly what we have, and you can delete it
+      from inside the app at any time.
+    </p>
+
+    <p>
+      If you have questions, email
+      <a href="mailto:katrinmalfent@gmail.com">katrinmalfent@gmail.com</a>.
+    </p>
+
+    <h2>What Fairshare collects</h2>
+
+    <h3>When you use the app without signing in</h3>
+    <p>
+      If you never sign in (the free tier),
+      <strong>nothing leaves your device</strong>. Your household, members,
+      tasks, and completion history are stored only in the app's local
+      storage on your phone. We have no copy of any of it. Deleting the
+      app erases this data.
+    </p>
+
+    <h3>When you sign in with Apple</h3>
+    <p>
+      Fairshare lets you "Sign in with Apple" so you can sync your household
+      across devices and invite other people to join you. When you sign in,
+      we receive and store on our server:
+    </p>
+    <ul>
+      <li>
+        <strong>Apple user identifier</strong> (a stable token Apple generates
+        for our app — opaque, not your Apple ID)
+      </li>
+      <li>
+        <strong>Email address</strong>, only if Apple shares it. If you choose
+        Apple's "Hide my email" option, we receive a relay address
+        (<code>@privaterelay.appleid.com</code>) and never see your real
+        email. Either way, we never email you marketing.
+      </li>
+      <li>
+        <strong>Display name and avatar initial</strong>, as you've set them
+        in the app
+      </li>
+    </ul>
+    <p>
+      When you sync, your tasks, household members, and completion history
+      are also stored on our server so other devices in the household can
+      see them. This is the data that makes "shared household" work.
+    </p>
+
+    <h3>Push notifications</h3>
+    <p>
+      If you allow notifications and you're signed in, the app registers a
+      push token with Apple's notification service. We store the token only
+      so we can let other people in your household know when you've completed
+      a task. We delete the token when you sign out or delete your account.
+    </p>
+
+    <h3>What we don't collect</h3>
+    <ul>
+      <li>We don't track you. There are no analytics, no ad SDKs, no third-party trackers, no fingerprinting.</li>
+      <li>We don't read your contacts, photos, location, calendar, microphone, camera, or health data.</li>
+      <li>We don't sell, rent, or share your data with anyone for advertising.</li>
+      <li>We don't profile you or build any kind of user model.</li>
+    </ul>
+
+    <h2>How we use your data</h2>
+    <p>
+      We use it to make the app work — sync your household across your
+      devices, deliver notifications to other members when you mark a task
+      done, and keep you signed in. That's it.
+    </p>
+    <p>
+      We retain your data as long as your account exists. When you delete
+      your account (see below), we erase the data within 30 days from
+      primary databases. Backup snapshots are rotated within 90 days and
+      that erases anything we still hold.
+    </p>
+
+    <h2>How to delete your data</h2>
+    <p>
+      You can delete everything at any time, from inside the app:
+    </p>
+    <p style="font-weight: 600;">
+      Settings → Delete account and data
+    </p>
+    <p>
+      If you're signed in, this calls our server to permanently remove:
+    </p>
+    <ul>
+      <li>Your user record</li>
+      <li>
+        Every household you own (and every task and completion in those
+        households — other members lose access too, by design)
+      </li>
+      <li>
+        Your membership in any household someone else owns (they keep their
+        data; you simply leave)
+      </li>
+      <li>Your push tokens and Apple identifier</li>
+    </ul>
+    <p>
+      It also wipes the app's local storage on your phone and cancels any
+      scheduled local notifications. If the network call fails for any
+      reason, we don't wipe local data — we surface the error and let you
+      retry, so you're never left with orphaned server data and no record
+      of it.
+    </p>
+    <p>
+      If you can't access the app, you can email
+      <a href="mailto:katrinmalfent@gmail.com">katrinmalfent@gmail.com</a>
+      with your account email and we'll delete your data manually.
+    </p>
+
+    <h2>Where your data lives</h2>
+    <p>
+      Server data is hosted on infrastructure providers we use to run the
+      backend (currently Fly.io). The data is stored in their European
+      datacenter (Frankfurt). We use TLS in transit and encrypted-at-rest
+      storage for the database.
+    </p>
+    <p>
+      We don't transfer your data outside the providers we list. If we add
+      a new provider that stores or processes your data, we'll update this
+      policy and note the change above.
+    </p>
+
+    <h2>Children</h2>
+    <p>
+      Fairshare is rated for general audiences but isn't designed for or
+      directed at children under 13. We don't knowingly collect data from
+      children. If you believe we have, email us and we'll delete it.
+    </p>
+
+    <h2>Changes to this policy</h2>
+    <p>
+      We'll update this policy if we change how we handle your data — for
+      example, if we add a payment provider, an analytics tool, or a new
+      sync provider. The "Last updated" date at the top reflects the most
+      recent change. Material changes will also be communicated in-app the
+      next time you open it.
+    </p>
+
+    <h2>Contact</h2>
+    <p style="font-weight: 600; font-size: 18px;">
+      <a href="mailto:katrinmalfent@gmail.com">katrinmalfent@gmail.com</a>
+    </p>
+    <p style="color: var(--text-muted)">
+      If you'd like to know what data we currently have on you, request a
+      copy, or ask us to correct something — that email is the way to do
+      it.
+    </p>
+
+    <hr />
+
+    <p style="color: var(--text-subtle); font-size: 14px; text-align: center;">
+      Fairshare is a small, indie app. The fastest path to an answer is
+      usually just emailing.
+    </p>
+  </main>
+
+  <footer class="site">
+    <nav>
+      <a href="/">Home</a>
+      <a href="/support/">Support</a>
+      <a href="mailto:katrinmalfent@gmail.com">Contact</a>
+    </nav>
+    <p>© 2026 Fairshare. Made with care.</p>
+  </footer>
+</body>
+</html>
